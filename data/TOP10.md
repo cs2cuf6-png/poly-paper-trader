@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+205.71**
+- Open Unrealized PnL: **$+233.73**
 - Closed Realized PnL: **$-16.05** (15 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 13 | $+23.28 | $+183.95 |
-| `crypto` | 3 / 3 | 2 | $+314.80 | $-200.00 |
-| `science` | 3 / 3 | 0 | $-132.37 | $+0.00 |
+| `weather` | 3 / 3 | 13 | $+31.97 | $+183.95 |
+| `crypto` | 3 / 3 | 2 | $+330.98 | $-200.00 |
+| `science` | 3 / 3 | 0 | $-129.22 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.410 | 84.4% | +36.0% | $-15.30 | 16 |
-| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.965 | 64.5% | +30.8% | $+186.37 | 64 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.490 | 85.7% | +27.5% | $-15.83 | 23 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.850 | 70.8% | +26.0% | $+89.76 | 91 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.994 | 88.6% | +24.2% | $+54.41 | 23 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.830 | 76.4% | +16.6% | $+38.67 | 79 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.260 | 49.9% | +12.0% | $-31.34 | 87 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.025 | 24.7% | +12.0% | $-80.29 | 72 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 71 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.440 | 84.4% | +36.0% | $-9.11 | 17 |
+| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.965 | 64.5% | +30.8% | $+186.37 | 65 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.500 | 85.7% | +27.5% | $-14.11 | 24 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.900 | 70.8% | +26.0% | $+100.92 | 92 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.999 | 88.6% | +24.2% | $+55.19 | 24 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.860 | 76.4% | +16.6% | $+43.68 | 80 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.260 | 49.9% | +12.0% | $-31.34 | 88 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.029 | 24.7% | +12.0% | $-77.14 | 73 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 72 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
