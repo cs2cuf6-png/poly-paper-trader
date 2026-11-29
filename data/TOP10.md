@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+180.82**
+- Open Unrealized PnL: **$+182.59**
 - Closed Realized PnL: **$-74.48** (14 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 12 | $+42.05 | $+125.52 |
-| `crypto` | 3 / 3 | 2 | $+281.95 | $-200.00 |
-| `science` | 3 / 3 | 0 | $-143.17 | $+0.00 |
+| `weather` | 3 / 3 | 12 | $+37.22 | $+125.52 |
+| `crypto` | 3 / 3 | 2 | $+290.11 | $-200.00 |
+| `science` | 3 / 3 | 0 | $-144.75 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.996 | 96.7% | +33.5% | $+57.79 | 45 |
-| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.920 | 64.5% | +30.8% | $+173.02 | 42 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.530 | 85.7% | +27.5% | $-8.96 | 1 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.830 | 70.8% | +26.0% | $+85.30 | 69 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.600 | 88.6% | +24.2% | $-6.79 | 1 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.740 | 76.4% | +16.6% | $+23.63 | 57 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.240 | 49.9% | +12.0% | $-36.63 | 65 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.018 | 24.7% | +12.0% | $-85.81 | 50 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 49 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.996 | 96.7% | +33.5% | $+57.79 | 46 |
+| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.940 | 64.5% | +30.8% | $+178.95 | 43 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.520 | 85.7% | +27.5% | $-10.67 | 2 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.840 | 70.8% | +26.0% | $+87.53 | 70 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.580 | 88.6% | +24.2% | $-9.90 | 2 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.740 | 76.4% | +16.6% | $+23.63 | 58 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.240 | 49.9% | +12.0% | $-36.63 | 66 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.016 | 24.7% | +12.0% | $-87.39 | 51 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 50 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,000 November 23-29? (↑ 62,000) | $0.408 | — | 67.9% | +27.0% | $-100.00 | 27 |
