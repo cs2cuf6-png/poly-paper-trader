@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+185.72**
+- Open Unrealized PnL: **$+179.22**
 - Closed Realized PnL: **$-16.05** (15 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 13 | $-15.00 | $+183.95 |
-| `crypto` | 3 / 3 | 2 | $+342.83 | $-200.00 |
+| `weather` | 3 / 3 | 13 | $-13.96 | $+183.95 |
+| `crypto` | 3 / 3 | 2 | $+335.29 | $-200.00 |
 | `science` | 3 / 3 | 0 | $-142.11 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.460 | 84.4% | +36.0% | $-4.97 | 4 |
-| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.973 | 64.5% | +30.8% | $+188.75 | 52 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.500 | 85.7% | +27.5% | $-14.11 | 11 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.920 | 70.8% | +26.0% | $+105.39 | 79 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.670 | 88.6% | +24.2% | $+4.08 | 11 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.890 | 76.4% | +16.6% | $+48.69 | 67 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.250 | 49.9% | +12.0% | $-33.98 | 75 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.016 | 24.7% | +12.0% | $-87.39 | 60 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 59 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.450 | 84.4% | +36.0% | $-7.04 | 5 |
+| 2 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.972 | 64.5% | +30.8% | $+188.45 | 53 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.500 | 85.7% | +27.5% | $-14.11 | 12 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.910 | 70.8% | +26.0% | $+103.16 | 80 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.690 | 88.6% | +24.2% | $+7.19 | 12 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.860 | 76.4% | +16.6% | $+43.68 | 68 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.250 | 49.9% | +12.0% | $-33.98 | 76 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.016 | 24.7% | +12.0% | $-87.39 | 61 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 60 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
