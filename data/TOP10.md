@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$-173.35**
-- Closed Realized PnL: **$+236.05** (17 settled)
+- Open Unrealized PnL: **$-152.28**
+- Closed Realized PnL: **$+136.05** (18 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 14 | $-138.06 | $+239.29 |
-| `crypto` | 3 / 3 | 3 | $+111.59 | $-3.24 |
-| `science` | 3 / 3 | 0 | $-146.88 | $+0.00 |
+| `weather` | 3 / 3 | 14 | $-141.36 | $+239.29 |
+| `crypto` | 3 / 3 | 4 | $+142.82 | $-103.24 |
+| `science` | 3 / 3 | 0 | $-153.74 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,29 +18,30 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-20.74 | 1 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.400 | 84.4% | +36.0% | $-17.37 | 24 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.370 | 81.4% | +33.7% | $-22.41 | 3 |
-| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.010 | 85.7% | +27.5% | $-98.28 | 31 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.860 | 70.8% | +26.0% | $+91.99 | 99 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.840 | 76.4% | +16.6% | $+40.34 | 87 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.220 | 49.9% | +12.0% | $-41.91 | 95 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.020 | 24.7% | +12.0% | $-84.23 | 80 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 79 |
-| 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
-| 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
-| 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
-| 13 | CLOSED | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.971 | 64.5% | +30.8% | $+196.76 | 71 |
-| 14 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,000 November 23-29? (↑ 62,000) | $0.408 | — | 67.9% | +27.0% | $-100.00 | 27 |
-| 15 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 26? (↓ 60,000) | $0.338 | $0.540 | 60.4% | +26.6% | $-100.00 | 12 |
-| 16 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 6°C on November 26? (6°C) | $0.490 | $0.999 | 73.8% | +24.9% | $+104.16 | 34 |
-| 17 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.999 | 88.6% | +24.2% | $+55.34 | 28 |
-| 18 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 16°C on November 27? (16°C) | $0.712 | — | 89.5% | +18.3% | $-100.00 | 48 |
-| 19 | CLOSED | `weather` | **YES** | Will the highest temperature in Paris be 4°C on November 28? (4°C) | $0.256 | — | 43.0% | +17.4% | $-100.00 | 34 |
-| 20 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 16°C on November 26? (16°C) | $0.833 | $0.999 | 98.5% | +15.2% | $+20.02 | 26 |
-| 21 | CLOSED | `weather` | **YES** | Will the highest temperature in Buenos Aires be 26°C on November 26? (26°C) | $0.207 | — | 33.8% | +13.1% | $-100.00 | 38 |
-| 22 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 27°C on November 26? (27°C) | $0.520 | — | 64.5% | +12.5% | $-100.00 | 38 |
-| 23 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 28°C on November 26? (28°C) | $0.783 | $0.999 | 89.7% | +11.4% | $+27.70 | 38 |
-| 24 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 27? (15°C) | $0.585 | $0.999 | 69.8% | +11.3% | $+70.96 | 48 |
-| 25 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 7°C on November 26? (7°C) | $0.827 | $0.999 | 92.9% | +10.2% | $+20.87 | 34 |
-| 26 | CLOSED | `weather` | **YES** | Will the highest temperature in Paris be 5°C on November 26? (5°C) | $0.263 | $0.999 | 36.0% | +9.7% | $+279.93 | 33 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.400 | 84.4% | +36.0% | $-17.37 | 25 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.360 | 81.4% | +33.7% | $-24.51 | 4 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.300 | 63.7% | +31.9% | $-5.69 | 1 |
+| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.003 | 85.7% | +27.5% | $-99.48 | 32 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.910 | 70.8% | +26.0% | $+103.16 | 100 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.870 | 76.4% | +16.6% | $+45.35 | 88 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.200 | 49.9% | +12.0% | $-47.19 | 96 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.018 | 24.7% | +12.0% | $-85.81 | 81 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 80 |
+| 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
+| 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
+| 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
+| 13 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
+| 14 | CLOSED | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.971 | 64.5% | +30.8% | $+196.76 | 71 |
+| 15 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,000 November 23-29? (↑ 62,000) | $0.408 | — | 67.9% | +27.0% | $-100.00 | 27 |
+| 16 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 26? (↓ 60,000) | $0.338 | $0.540 | 60.4% | +26.6% | $-100.00 | 12 |
+| 17 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 6°C on November 26? (6°C) | $0.490 | $0.999 | 73.8% | +24.9% | $+104.16 | 34 |
+| 18 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 35°C on November 29? (35°C) | $0.644 | $0.999 | 88.6% | +24.2% | $+55.34 | 28 |
+| 19 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 16°C on November 27? (16°C) | $0.712 | — | 89.5% | +18.3% | $-100.00 | 48 |
+| 20 | CLOSED | `weather` | **YES** | Will the highest temperature in Paris be 4°C on November 28? (4°C) | $0.256 | — | 43.0% | +17.4% | $-100.00 | 34 |
+| 21 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 16°C on November 26? (16°C) | $0.833 | $0.999 | 98.5% | +15.2% | $+20.02 | 26 |
+| 22 | CLOSED | `weather` | **YES** | Will the highest temperature in Buenos Aires be 26°C on November 26? (26°C) | $0.207 | — | 33.8% | +13.1% | $-100.00 | 38 |
+| 23 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 27°C on November 26? (27°C) | $0.520 | — | 64.5% | +12.5% | $-100.00 | 38 |
+| 24 | CLOSED | `weather` | **NO** | Will the highest temperature in Buenos Aires be 28°C on November 26? (28°C) | $0.783 | $0.999 | 89.7% | +11.4% | $+27.70 | 38 |
+| 25 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 27? (15°C) | $0.585 | $0.999 | 69.8% | +11.3% | $+70.96 | 48 |
+| 26 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 7°C on November 26? (7°C) | $0.827 | $0.999 | 92.9% | +10.2% | $+20.87 | 34 |
+| 27 | CLOSED | `weather` | **YES** | Will the highest temperature in Paris be 5°C on November 26? (5°C) | $0.263 | $0.999 | 36.0% | +9.7% | $+279.93 | 33 |
