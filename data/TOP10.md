@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$-196.98**
+- Open Unrealized PnL: **$-208.01**
 - Closed Realized PnL: **$+36.05** (19 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 15 | $-147.68 | $+139.29 |
-| `crypto` | 3 / 3 | 4 | $+116.10 | $-103.24 |
-| `science` | 3 / 3 | 0 | $-165.40 | $+0.00 |
+| `weather` | 3 / 3 | 15 | $-149.54 | $+139.29 |
+| `crypto` | 3 / 3 | 4 | $+99.05 | $-103.24 |
+| `science` | 3 / 3 | 0 | $-157.51 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.011 | 84.4% | +36.0% | $-97.73 | 34 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.320 | 81.4% | +33.7% | $-32.90 | 13 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.090 | 63.7% | +31.9% | $-71.71 | 10 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.991 | 70.8% | +26.0% | $+121.24 | 109 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 8°C on December 1? (8°C) | $0.591 | $0.490 | 81.4% | +22.3% | $-17.06 | 4 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.997 | 76.4% | +16.6% | $+66.57 | 97 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.120 | 49.9% | +12.0% | $-68.31 | 105 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.030 | 24.7% | +12.0% | $-76.35 | 90 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 89 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.002 | 84.4% | +36.0% | $-99.59 | 35 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.320 | 81.4% | +33.7% | $-32.90 | 14 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.040 | 63.7% | +31.9% | $-87.43 | 11 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.991 | 70.8% | +26.0% | $+121.24 | 110 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 8°C on December 1? (8°C) | $0.591 | $0.490 | 81.4% | +22.3% | $-17.06 | 5 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.989 | 76.4% | +16.6% | $+65.23 | 98 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.120 | 49.9% | +12.0% | $-68.31 | 106 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.040 | 24.7% | +12.0% | $-68.46 | 91 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 90 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
