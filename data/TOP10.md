@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$-160.58**
+- Open Unrealized PnL: **$-142.75**
 - Closed Realized PnL: **$+136.05** (18 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 14 | $-156.12 | $+239.29 |
-| `crypto` | 3 / 3 | 4 | $+150.06 | $-103.24 |
+| `weather` | 3 / 3 | 14 | $-143.86 | $+239.29 |
+| `crypto` | 3 / 3 | 4 | $+155.63 | $-103.24 |
 | `science` | 3 / 3 | 0 | $-154.52 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.370 | 84.4% | +36.0% | $-23.57 | 27 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.320 | 81.4% | +33.7% | $-32.90 | 6 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.300 | 63.7% | +31.9% | $-5.69 | 3 |
-| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.002 | 85.7% | +27.5% | $-99.66 | 34 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.920 | 70.8% | +26.0% | $+105.39 | 102 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.900 | 76.4% | +16.6% | $+50.36 | 90 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.200 | 49.9% | +12.0% | $-47.19 | 98 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.017 | 24.7% | +12.0% | $-86.60 | 83 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 82 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | $0.420 | 84.4% | +36.0% | $-13.24 | 28 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.330 | 81.4% | +33.7% | $-30.80 | 7 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.300 | 63.7% | +31.9% | $-5.69 | 4 |
+| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | $0.001 | 85.7% | +27.5% | $-99.83 | 35 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.930 | 70.8% | +26.0% | $+107.62 | 103 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.920 | 76.4% | +16.6% | $+53.70 | 91 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.200 | 49.9% | +12.0% | $-47.19 | 99 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.017 | 24.7% | +12.0% | $-86.60 | 84 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 83 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
