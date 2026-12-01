@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$-39.05**
+- Open Unrealized PnL: **$-34.96**
 - Closed Realized PnL: **$-63.95** (20 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 15 | $-149.75 | $+139.29 |
-| `crypto` | 3 / 3 | 5 | $+273.46 | $-203.24 |
-| `science` | 3 / 3 | 0 | $-162.76 | $+0.00 |
+| `weather` | 3 / 3 | 15 | $-153.14 | $+139.29 |
+| `crypto` | 3 / 3 | 5 | $+288.82 | $-203.24 |
+| `science` | 3 / 3 | 0 | $-170.64 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Ethereum dip to $1,600 November 30-December 6? (↓ 1,600) | $0.187 | $0.350 | 55.5% | +36.8% | $+87.66 | 3 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | — | 84.4% | +36.0% | $-99.79 | 38 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.320 | 81.4% | +33.7% | $-32.90 | 17 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.994 | 70.8% | +26.0% | $+121.91 | 113 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 8°C on December 1? (8°C) | $0.591 | $0.490 | 81.4% | +22.3% | $-17.06 | 8 |
-| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.981 | 76.4% | +16.6% | $+63.89 | 101 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.130 | 49.9% | +12.0% | $-65.67 | 109 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.030 | 24.7% | +12.0% | $-76.35 | 94 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 93 |
+| 1 | OPEN | `crypto` | **NO** | Will Ethereum dip to $1,600 November 30-December 6? (↓ 1,600) | $0.187 | $0.380 | 55.5% | +36.8% | $+103.74 | 4 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on November 30? (84-85°F) | $0.484 | — | 84.4% | +36.0% | $-99.79 | 39 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in London be 14°C on December 1? (14°C) | $0.477 | $0.320 | 81.4% | +33.7% | $-32.90 | 18 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.990 | 70.8% | +26.0% | $+121.02 | 114 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 8°C on December 1? (8°C) | $0.591 | $0.470 | 81.4% | +22.3% | $-20.45 | 9 |
+| 6 | OPEN | `crypto` | **NO** | Will XRP reach $1.00 in November? (↑ 1.00) | $0.599 | $0.982 | 76.4% | +16.6% | $+64.06 | 102 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.130 | 49.9% | +12.0% | $-65.67 | 110 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.020 | 24.7% | +12.0% | $-84.23 | 95 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 94 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 72-73°F on November 28? (72-73°F) | $0.631 | $0.995 | 96.7% | +33.5% | $+58.43 | 51 |
