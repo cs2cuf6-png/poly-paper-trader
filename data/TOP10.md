@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+97.20**
+- Open Unrealized PnL: **$+59.21**
 - Closed Realized PnL: **$-194.13** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 13 | $-79.97 | $-81.20 |
-| `crypto` | 3 / 3 | 8 | $+359.95 | $-112.92 |
-| `science` | 3 / 3 | 0 | $-182.78 | $+0.00 |
+| `weather` | 3 / 3 | 13 | $-124.74 | $-81.20 |
+| `crypto` | 3 / 3 | 8 | $+374.38 | $-112.92 |
+| `science` | 3 / 3 | 0 | $-190.43 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.270 | 58.2% | +42.8% | $+75.71 | 12 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Chicago be between 54-55°F on December 2? (54-55°F) | $0.598 | $0.400 | 99.5% | +39.8% | $-33.08 | 14 |
-| 3 | OPEN | `crypto` | **NO** | Will Ethereum dip to $1,600 November 30-December 6? (↓ 1,600) | $0.187 | $0.610 | 55.5% | +36.8% | $+227.06 | 21 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.500 | 65.3% | +33.5% | $+57.18 | 15 |
-| 5 | OPEN | `weather` | **YES** | Will the highest temperature in Paris be 9°C on December 3? (9°C) | $0.207 | $0.160 | 42.8% | +22.1% | $-22.88 | 6 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 11°C on December 3? (11°C) | $0.461 | $0.350 | 64.9% | +18.8% | $-24.01 | 5 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.090 | 49.9% | +12.0% | $-76.23 | 127 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.018 | 24.7% | +12.0% | $-85.81 | 112 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 111 |
+| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.320 | 58.2% | +42.8% | $+108.24 | 13 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Chicago be between 54-55°F on December 2? (54-55°F) | $0.598 | $0.360 | 99.5% | +39.8% | $-39.77 | 15 |
+| 3 | OPEN | `crypto` | **NO** | Will Ethereum dip to $1,600 November 30-December 6? (↓ 1,600) | $0.187 | $0.500 | 55.5% | +36.8% | $+168.08 | 22 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.630 | 65.3% | +33.5% | $+98.05 | 16 |
+| 5 | OPEN | `weather` | **YES** | Will the highest temperature in Paris be 9°C on December 3? (9°C) | $0.207 | $0.090 | 42.8% | +22.1% | $-56.62 | 7 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 11°C on December 3? (11°C) | $0.461 | $0.330 | 64.9% | +18.8% | $-28.35 | 6 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.070 | 49.9% | +12.0% | $-81.52 | 128 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.015 | 24.7% | +12.0% | $-88.17 | 113 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.060 | 13.6% | +6.1% | $-20.74 | 112 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $61,000 on December 1? (↑ 61,000) | $0.242 | — | 62.9% | +38.7% | $-100.00 | 3 |
