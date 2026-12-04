@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+251.36**
+- Open Unrealized PnL: **$+236.59**
 - Closed Realized PnL: **$-313.91** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 11 | $-151.16 | $+166.09 |
-| `crypto` | 3 / 3 | 10 | $+568.11 | $-479.99 |
+| `weather` | 3 / 3 | 11 | $-153.56 | $+166.09 |
+| `crypto` | 3 / 3 | 10 | $+555.74 | $-479.99 |
 | `science` | 3 / 3 | 0 | $-165.59 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.730 | 58.2% | +42.8% | $+375.06 | 32 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 4? (84-85°F) | $0.318 | $0.190 | 74.4% | +42.6% | $-40.22 | 12 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $50,000 November 30-December 6? (↓ 50,000) | $0.326 | $0.286 | 71.9% | +39.3% | $-12.19 | 10 |
-| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 11°C on December 4? (11°C) | $0.543 | $0.002 | 91.5% | +37.3% | $-99.63 | 5 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.971 | 65.3% | +33.5% | $+205.25 | 35 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 7°C on December 5? (7°C) | $0.710 | $0.630 | 86.2% | +15.1% | $-11.31 | 4 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.120 | 49.9% | +12.0% | $-68.31 | 147 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 132 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 131 |
+| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.730 | 58.2% | +42.8% | $+375.06 | 33 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 4? (84-85°F) | $0.318 | $0.160 | 74.4% | +42.6% | $-49.66 | 13 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $50,000 November 30-December 6? (↓ 50,000) | $0.326 | $0.258 | 71.9% | +39.3% | $-20.79 | 11 |
+| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 11°C on December 4? (11°C) | $0.543 | $0.002 | 91.5% | +37.3% | $-99.63 | 6 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.959 | 65.3% | +33.5% | $+201.48 | 36 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 7°C on December 5? (7°C) | $0.710 | $0.680 | 86.2% | +15.1% | $-4.27 | 5 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.120 | 49.9% | +12.0% | $-68.31 | 148 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 133 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 132 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 26? (15°C) | $0.437 | — | 84.4% | +40.7% | $-100.00 | 26 |
