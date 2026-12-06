@@ -1,14 +1,14 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+703.99**
-- Closed Realized PnL: **$-638.51** (21 settled)
+- Open Unrealized PnL: **$+629.23**
+- Closed Realized PnL: **$-673.41** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 10 | $+82.43 | $-58.52 |
+| `weather` | 3 / 3 | 10 | $+7.68 | $-93.42 |
 | `crypto` | 3 / 3 | 11 | $+815.37 | $-579.99 |
 | `science` | 3 / 3 | 0 | $-193.81 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.900 | 58.2% | +42.8% | $+485.69 | 79 |
-| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.600 | 67.6% | +39.8% | $+115.94 | 37 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.998 | 65.3% | +33.5% | $+213.74 | 82 |
-| 4 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 78-79°F on December 5? (78-79°F) | $0.591 | $0.999 | 87.4% | +28.3% | $+69.09 | 40 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 13°C on December 7? (13°C) | $0.621 | $0.670 | 87.3% | +25.2% | $+7.87 | 7 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 10°C on December 6? (10°C) | $0.578 | $0.610 | 72.3% | +14.5% | $+5.46 | 26 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.043 | 49.9% | +12.0% | $-88.65 | 194 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.003 | 24.7% | +12.0% | $-97.63 | 179 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 178 |
+| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.900 | 58.2% | +42.8% | $+485.69 | 80 |
+| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.600 | 67.6% | +39.8% | $+115.94 | 38 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 7? (84-85°F) | $0.380 | $0.340 | 76.3% | +38.3% | $-10.49 | 1 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.998 | 65.3% | +33.5% | $+213.74 | 83 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 13°C on December 7? (13°C) | $0.621 | $0.700 | 87.3% | +25.2% | $+12.70 | 8 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 10°C on December 6? (10°C) | $0.578 | $0.610 | 72.3% | +14.5% | $+5.46 | 27 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.043 | 49.9% | +12.0% | $-88.65 | 195 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.003 | 24.7% | +12.0% | $-97.63 | 180 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 179 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 4? (84-85°F) | $0.318 | — | 74.4% | +42.6% | $-100.00 | 33 |
@@ -43,8 +43,8 @@
 | 23 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 5°C on November 28? (5°C) | $0.495 | $0.999 | 81.5% | +31.9% | $+101.88 | 34 |
 | 24 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $58,000 November 30-December 6? (↓ 58,000) | $0.318 | $0.040 | 63.7% | +31.9% | $-100.00 | 11 |
 | 25 | CLOSED | `crypto` | **NO** | Will XRP reach $1.00 November 23-29? (↑ 1.00) | $0.337 | $0.971 | 64.5% | +30.8% | $+196.76 | 71 |
-| 26 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | — | 85.7% | +27.5% | $-100.00 | 37 |
-| 27 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,000 November 23-29? (↑ 62,000) | $0.408 | — | 67.9% | +27.0% | $-100.00 | 27 |
-| 28 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 26? (↓ 60,000) | $0.338 | $0.540 | 60.4% | +26.6% | $-100.00 | 12 |
-| 29 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.993 | 70.8% | +26.0% | $+123.25 | 116 |
-| 30 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 6°C on November 26? (6°C) | $0.490 | $0.999 | 73.8% | +24.9% | $+104.16 | 34 |
+| 26 | CLOSED | `weather` | **NO** | Will the highest temperature in Dallas be between 78-79°F on December 5? (78-79°F) | $0.591 | $0.999 | 87.4% | +28.3% | $+69.26 | 40 |
+| 27 | CLOSED | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 15°C on November 30? (15°C) | $0.582 | — | 85.7% | +27.5% | $-100.00 | 37 |
+| 28 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,000 November 23-29? (↑ 62,000) | $0.408 | — | 67.9% | +27.0% | $-100.00 | 27 |
+| 29 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 26? (↓ 60,000) | $0.338 | $0.540 | 60.4% | +26.6% | $-100.00 | 12 |
+| 30 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $62,500 in November? (↑ 62,500) | $0.448 | $0.993 | 70.8% | +26.0% | $+123.25 | 116 |
