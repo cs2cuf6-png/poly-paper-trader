@@ -1,16 +1,16 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+567.00**
+- Open Unrealized PnL: **$+622.69**
 - Closed Realized PnL: **$-673.41** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 10 | $+38.00 | $-93.42 |
-| `crypto` | 3 / 3 | 11 | $+720.95 | $-579.99 |
-| `science` | 3 / 3 | 0 | $-191.96 | $+0.00 |
+| `weather` | 3 / 3 | 10 | $+61.73 | $-93.42 |
+| `crypto` | 3 / 3 | 11 | $+752.66 | $-579.99 |
+| `science` | 3 / 3 | 0 | $-191.70 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.860 | 58.2% | +42.8% | $+459.66 | 85 |
-| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.410 | 67.6% | +39.8% | $+47.56 | 43 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 7? (84-85°F) | $0.380 | $0.320 | 76.3% | +38.3% | $-15.76 | 6 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.998 | 65.3% | +33.5% | $+213.74 | 88 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 13°C on December 7? (13°C) | $0.621 | $0.760 | 87.3% | +25.2% | $+22.36 | 13 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 10°C on December 6? (10°C) | $0.578 | $0.760 | 72.3% | +14.5% | $+31.40 | 32 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.050 | 49.9% | +12.0% | $-86.80 | 200 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.003 | 24.7% | +12.0% | $-97.63 | 185 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 184 |
+| 1 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.870 | 58.2% | +42.8% | $+466.16 | 86 |
+| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.480 | 67.6% | +39.8% | $+72.76 | 44 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 7? (84-85°F) | $0.380 | $0.320 | 76.3% | +38.3% | $-15.76 | 7 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,000 November 30-December 6? (↑ 62,000) | $0.318 | $0.998 | 65.3% | +33.5% | $+213.74 | 89 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 13°C on December 7? (13°C) | $0.621 | $0.800 | 87.3% | +25.2% | $+28.80 | 14 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 10°C on December 6? (10°C) | $0.578 | $0.860 | 72.3% | +14.5% | $+48.68 | 33 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.051 | 49.9% | +12.0% | $-86.53 | 201 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.003 | 24.7% | +12.0% | $-97.63 | 186 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 185 |
 | 10 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Miami be between 84-85°F on December 4? (84-85°F) | $0.318 | — | 74.4% | +42.6% | $-100.00 | 33 |
