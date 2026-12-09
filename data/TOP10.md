@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+70.06**
+- Open Unrealized PnL: **$+43.69**
 - Closed Realized PnL: **$-751.56** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 11 | $-144.61 | $-362.69 |
-| `crypto` | 3 / 3 | 10 | $+407.99 | $-388.87 |
+| `weather` | 3 / 3 | 11 | $-141.55 | $-362.69 |
+| `crypto` | 3 / 3 | 10 | $+378.56 | $-388.87 |
 | `science` | 3 / 3 | 0 | $-193.32 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.260 | 82.1% | +50.9% | $-16.66 | 6 |
-| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.840 | 58.2% | +42.8% | $+446.64 | 148 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | $0.005 | 92.3% | +42.7% | $-98.99 | 25 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.230 | 66.6% | +41.8% | $-7.03 | 1 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 10? (13°C) | $0.436 | $0.310 | 85.3% | +41.7% | $-28.96 | 4 |
-| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.190 | 67.6% | +39.8% | $-31.62 | 106 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.015 | 49.9% | +12.0% | $-96.04 | 263 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 248 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 247 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.250 | 82.1% | +50.9% | $-19.87 | 7 |
+| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.830 | 58.2% | +42.8% | $+440.13 | 149 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | $0.002 | 92.3% | +42.7% | $-99.60 | 26 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.200 | 66.6% | +41.8% | $-19.16 | 2 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 10? (13°C) | $0.436 | $0.340 | 85.3% | +41.7% | $-22.09 | 5 |
+| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.160 | 67.6% | +39.8% | $-42.41 | 107 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.015 | 49.9% | +12.0% | $-96.04 | 264 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 249 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 248 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $50,000 in December? (↑ 50,000) | $0.177 | $0.030 | 63.0% | +45.4% | $-100.00 | 45 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
