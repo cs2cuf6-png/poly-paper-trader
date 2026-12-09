@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+256.53**
+- Open Unrealized PnL: **$+179.56**
 - Closed Realized PnL: **$-582.30** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 12 | $-125.31 | $-293.42 |
-| `crypto` | 3 / 3 | 9 | $+574.90 | $-288.87 |
+| `weather` | 3 / 3 | 12 | $-134.57 | $-293.42 |
+| `crypto` | 3 / 3 | 9 | $+507.18 | $-288.87 |
 | `science` | 3 / 3 | 0 | $-193.05 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.280 | 82.1% | +50.9% | $-10.25 | 1 |
-| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $50,000 in December? (↑ 50,000) | $0.177 | $0.230 | 63.0% | +45.4% | $+30.16 | 41 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Toronto be 7°C on December 8? (7°C) | $0.509 | — | 94.6% | +43.7% | $-99.80 | 33 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.890 | 58.2% | +42.8% | $+479.18 | 143 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | $0.420 | 92.3% | +42.7% | $-15.26 | 20 |
-| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.460 | 67.6% | +39.8% | $+65.56 | 101 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.019 | 49.9% | +12.0% | $-94.98 | 258 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.012 | 24.7% | +12.0% | $-90.54 | 243 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 242 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.270 | 82.1% | +50.9% | $-13.46 | 2 |
+| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $50,000 in December? (↑ 50,000) | $0.177 | $0.160 | 63.0% | +45.4% | $-9.45 | 42 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Toronto be 7°C on December 8? (7°C) | $0.509 | — | 94.6% | +43.7% | $-99.80 | 34 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.880 | 58.2% | +42.8% | $+472.67 | 144 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | $0.390 | 92.3% | +42.7% | $-21.31 | 21 |
+| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.400 | 67.6% | +39.8% | $+43.96 | 102 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.019 | 49.9% | +12.0% | $-94.98 | 259 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.012 | 24.7% | +12.0% | $-90.54 | 244 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 243 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $60,000 on November 30? (↓ 60,000) | $0.076 | $0.060 | 50.4% | +42.8% | $-100.00 | 1 |
