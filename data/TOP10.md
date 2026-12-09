@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+149.89**
+- Open Unrealized PnL: **$+152.92**
 - Closed Realized PnL: **$-751.56** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 11 | $-153.52 | $-362.69 |
-| `crypto` | 3 / 3 | 10 | $+496.72 | $-388.87 |
+| `weather` | 3 / 3 | 11 | $-146.44 | $-362.69 |
+| `crypto` | 3 / 3 | 10 | $+492.68 | $-388.87 |
 | `science` | 3 / 3 | 0 | $-193.32 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.240 | 82.1% | +50.9% | $-23.07 | 10 |
-| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.850 | 58.2% | +42.8% | $+453.15 | 152 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | — | 92.3% | +42.7% | $-99.19 | 29 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.380 | 66.6% | +41.8% | $+53.60 | 5 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 10? (13°C) | $0.436 | $0.300 | 85.3% | +41.7% | $-31.25 | 8 |
-| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.250 | 67.6% | +39.8% | $-10.02 | 110 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.015 | 49.9% | +12.0% | $-96.04 | 267 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 252 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 251 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | $0.240 | 82.1% | +50.9% | $-23.07 | 11 |
+| 2 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.850 | 58.2% | +42.8% | $+453.15 | 153 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 9? (12°C) | $0.496 | — | 92.3% | +42.7% | $-98.99 | 30 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.370 | 66.6% | +41.8% | $+49.56 | 6 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 10? (13°C) | $0.436 | $0.330 | 85.3% | +41.7% | $-24.38 | 9 |
+| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.250 | 67.6% | +39.8% | $-10.02 | 111 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.015 | 49.9% | +12.0% | $-96.04 | 268 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 253 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 252 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $50,000 in December? (↑ 50,000) | $0.177 | $0.030 | 63.0% | +45.4% | $-100.00 | 45 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
