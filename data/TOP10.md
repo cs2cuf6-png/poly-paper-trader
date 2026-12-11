@@ -1,14 +1,14 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+603.25**
+- Open Unrealized PnL: **$+599.73**
 - Closed Realized PnL: **$-1,048.32** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 13 | $-101.57 | $-562.69 |
+| `weather` | 3 / 3 | 13 | $-105.09 | $-562.69 |
 | `crypto` | 3 / 3 | 8 | $+899.72 | $-485.63 |
 | `science` | 3 / 3 | 0 | $-194.90 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | — | 82.1% | +50.9% | $-99.68 | 29 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 52-53°F on December 11? (52-53°F) | $0.391 | $0.470 | 89.5% | +50.5% | $+20.34 | 17 |
-| 3 | OPEN | `weather` | **NO** | Will the highest temperature in New York City be between 48-49°F on December 12? (48-49°F) | $0.347 | $0.270 | 79.0% | +44.3% | $-22.23 | 1 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.950 | 58.2% | +42.8% | $+518.22 | 171 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.940 | 66.6% | +41.8% | $+279.95 | 24 |
-| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.560 | 67.6% | +39.8% | $+101.55 | 129 |
-| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.009 | 49.9% | +12.0% | $-97.62 | 286 |
-| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 271 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 270 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | — | 82.1% | +50.9% | $-99.68 | 30 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 52-53°F on December 11? (52-53°F) | $0.391 | $0.400 | 89.5% | +50.5% | $+2.42 | 18 |
+| 3 | OPEN | `weather` | **NO** | Will the highest temperature in New York City be between 48-49°F on December 12? (48-49°F) | $0.347 | $0.320 | 79.0% | +44.3% | $-7.83 | 2 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.950 | 58.2% | +42.8% | $+518.22 | 172 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.940 | 66.6% | +41.8% | $+279.95 | 25 |
+| 6 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.560 | 67.6% | +39.8% | $+101.55 | 130 |
+| 7 | OPEN | `science` | **NO** | Will there be at least 7500 measles cases in the U.S. in 2026? (↑7.5k) | $0.379 | $0.009 | 49.9% | +12.0% | $-97.62 | 287 |
+| 8 | OPEN | `science` | **NO** | Will there be at least 7000 measles cases in the U.S. in 2026? (↑7k) | $0.127 | $0.013 | 24.7% | +12.0% | $-89.75 | 272 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.070 | 13.6% | +6.1% | $-7.53 | 271 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 11 | CLOSED | `crypto` | **NO** | Will Bitcoin reach $50,000 in December? (↑ 50,000) | $0.177 | $0.030 | 63.0% | +45.4% | $-100.00 | 45 |
 | 12 | CLOSED | `crypto` | **NO** | Will Bitcoin dip to $52,000 on December 3? (↓ 52,000) | $0.299 | $0.267 | 73.7% | +43.8% | $-100.00 | 1 |
