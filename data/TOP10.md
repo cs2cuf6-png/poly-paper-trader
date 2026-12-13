@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+728.86**
+- Open Unrealized PnL: **$+746.82**
 - Closed Realized PnL: **$-1,676.64** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 14 | $-150.39 | $-976.64 |
-| `crypto` | 3 / 3 | 7 | $+911.99 | $-700.00 |
+| `weather` | 3 / 3 | 14 | $-128.58 | $-976.64 |
+| `crypto` | 3 / 3 | 7 | $+908.14 | $-700.00 |
 | `science` | 3 / 3 | 0 | $-32.74 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 13? (12°C) | $0.353 | $0.002 | 90.5% | +55.1% | $-99.43 | 23 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 14? (13°C) | $0.399 | $0.250 | 88.7% | +48.8% | $-37.40 | 8 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.955 | 58.2% | +42.8% | $+521.48 | 211 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.989 | 66.6% | +41.8% | $+299.76 | 64 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.530 | 67.6% | +39.8% | $+90.75 | 169 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 14? (12°C) | $0.671 | $0.580 | 99.6% | +32.5% | $-13.56 | 5 |
-| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.240 | 52.2% | +17.3% | $-31.11 | 31 |
-| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.590 | 83.4% | +9.2% | $-20.52 | 27 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.090 | 13.6% | +6.1% | $+18.89 | 310 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 13? (12°C) | $0.353 | $0.003 | 90.5% | +55.1% | $-99.15 | 24 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in London be 13°C on December 14? (13°C) | $0.399 | $0.330 | 88.7% | +48.8% | $-17.36 | 9 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.954 | 58.2% | +42.8% | $+520.83 | 212 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,000 December 7-13? (↑ 52,000) | $0.247 | $0.990 | 66.6% | +41.8% | $+300.16 | 65 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.520 | 67.6% | +39.8% | $+87.15 | 170 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 14? (12°C) | $0.671 | $0.590 | 99.6% | +32.5% | $-12.07 | 6 |
+| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.240 | 52.2% | +17.3% | $-31.11 | 32 |
+| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.590 | 83.4% | +9.2% | $-20.52 | 28 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.090 | 13.6% | +6.1% | $+18.89 | 311 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | — | 82.1% | +50.9% | $-100.00 | 30 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Atlanta be between 52-53°F on December 11? (52-53°F) | $0.391 | $0.999 | 89.5% | +50.5% | $+156.05 | 34 |
