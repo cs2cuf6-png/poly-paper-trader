@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+1,206.50**
+- Open Unrealized PnL: **$+1,146.04**
 - Closed Realized PnL: **$-1,062.80** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 15 | $-22.04 | $-867.00 |
-| `crypto` | 3 / 3 | 6 | $+1255.33 | $-195.80 |
+| `weather` | 3 / 3 | 15 | $-28.57 | $-867.00 |
+| `crypto` | 3 / 3 | 6 | $+1201.40 | $-195.80 |
 | `science` | 3 / 3 | 0 | $-26.79 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 48-49°F on December 16? (48-49°F) | $0.350 | $0.340 | 92.9% | +57.9% | $-2.93 | 10 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 56-57°F on December 15? (56-57°F) | $0.358 | $0.220 | 86.7% | +50.9% | $-38.54 | 10 |
-| 3 | OPEN | `crypto` | **NO** | Will Ethereum reach $1,500 in December? (↑ 1,500) | $0.073 | $0.471 | 55.8% | +48.4% | $+542.72 | 20 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.971 | 58.2% | +42.8% | $+531.89 | 243 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.780 | 67.6% | +39.8% | $+180.73 | 201 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 50-51°F on December 16? (50-51°F) | $0.662 | $0.790 | 98.1% | +32.0% | $+19.43 | 8 |
-| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.210 | 52.2% | +17.3% | $-39.72 | 63 |
-| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.600 | 83.4% | +9.2% | $-19.17 | 59 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.100 | 13.6% | +6.1% | $+32.10 | 342 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 48-49°F on December 16? (48-49°F) | $0.350 | $0.320 | 92.9% | +57.9% | $-8.64 | 11 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 56-57°F on December 15? (56-57°F) | $0.358 | $0.190 | 86.7% | +50.9% | $-46.92 | 11 |
+| 3 | OPEN | `crypto` | **NO** | Will Ethereum reach $1,500 in December? (↑ 1,500) | $0.073 | $0.431 | 55.8% | +48.4% | $+488.13 | 21 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.972 | 58.2% | +42.8% | $+532.54 | 244 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.780 | 67.6% | +39.8% | $+180.73 | 202 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in Atlanta be between 50-51°F on December 16? (50-51°F) | $0.662 | $0.840 | 98.1% | +32.0% | $+26.98 | 9 |
+| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.210 | 52.2% | +17.3% | $-39.72 | 64 |
+| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.600 | 83.4% | +9.2% | $-19.17 | 60 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.100 | 13.6% | +6.1% | $+32.10 | 343 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 13? (12°C) | $0.353 | — | 90.5% | +55.1% | $-100.00 | 31 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Miami be between 86-87°F on December 10? (86-87°F) | $0.312 | — | 82.1% | +50.9% | $-100.00 | 30 |
