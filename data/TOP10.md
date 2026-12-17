@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+1,094.24**
+- Open Unrealized PnL: **$+1,118.03**
 - Closed Realized PnL: **$-1,272.44** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 15 | $-12.53 | $-1076.64 |
-| `crypto` | 3 / 3 | 6 | $+1148.12 | $-195.80 |
+| `weather` | 3 / 3 | 15 | $+4.93 | $-1076.64 |
+| `crypto` | 3 / 3 | 6 | $+1154.45 | $-195.80 |
 | `science` | 3 / 3 | 0 | $-41.35 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 18? (11°C) | $0.388 | $0.320 | 95.0% | +56.2% | $-17.53 | 2 |
-| 2 | OPEN | `crypto` | **NO** | Will Ethereum reach $1,500 in December? (↑ 1,500) | $0.073 | $0.391 | 55.8% | +48.4% | $+433.55 | 66 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.974 | 58.2% | +42.8% | $+533.84 | 289 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.780 | 67.6% | +39.8% | $+180.73 | 247 |
-| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 60-61°F on December 18? (60-61°F) | $0.468 | $0.390 | 83.4% | +36.6% | $-16.68 | 2 |
-| 6 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.210 | 52.2% | +17.3% | $-39.72 | 109 |
-| 7 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 7°C on December 17? (7°C) | $0.634 | $0.771 | 77.0% | +13.6% | $+21.68 | 32 |
-| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.590 | 83.4% | +9.2% | $-20.52 | 105 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.090 | 13.6% | +6.1% | $+18.89 | 388 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 18? (11°C) | $0.388 | $0.370 | 95.0% | +56.2% | $-4.65 | 3 |
+| 2 | OPEN | `crypto` | **NO** | Will Ethereum reach $1,500 in December? (↑ 1,500) | $0.073 | $0.393 | 55.8% | +48.4% | $+436.28 | 67 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.974 | 58.2% | +42.8% | $+533.84 | 290 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.790 | 67.6% | +39.8% | $+184.33 | 248 |
+| 5 | OPEN | `weather` | **NO** | Will the highest temperature in Dallas be between 60-61°F on December 18? (60-61°F) | $0.468 | $0.390 | 83.4% | +36.6% | $-16.68 | 3 |
+| 6 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.210 | 52.2% | +17.3% | $-39.72 | 110 |
+| 7 | OPEN | `weather` | **NO** | Will the highest temperature in Seoul (Incheon) be 7°C on December 17? (7°C) | $0.634 | $0.800 | 77.0% | +13.6% | $+26.26 | 33 |
+| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.590 | 83.4% | +9.2% | $-20.52 | 106 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.090 | 13.6% | +6.1% | $+18.89 | 389 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Atlanta be between 48-49°F on December 16? (48-49°F) | $0.350 | — | 92.9% | +57.9% | $-100.00 | 54 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 13? (12°C) | $0.353 | — | 90.5% | +55.1% | $-100.00 | 31 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in New York City be between 50-51°F on December 8? (50-51°F) | $0.413 | — | 92.9% | +51.5% | $-100.00 | 44 |
