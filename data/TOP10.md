@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+792.78**
+- Open Unrealized PnL: **$+787.75**
 - Closed Realized PnL: **$-1,094.78** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 16 | $-34.38 | $-998.99 |
-| `crypto` | 3 / 3 | 5 | $+876.65 | $-95.80 |
+| `weather` | 3 / 3 | 16 | $-36.87 | $-998.99 |
+| `crypto` | 3 / 3 | 5 | $+874.11 | $-95.80 |
 | `science` | 3 / 3 | 0 | $-49.49 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Toronto be 5°C on December 21? (5°C) | $0.397 | $0.004 | 95.2% | +55.5% | $-98.99 | 34 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 10°C on December 21? (10°C) | $0.515 | $0.996 | 96.4% | +44.9% | $+93.23 | 56 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $47,500 in December? (↑ 47,500) | $0.197 | $0.442 | 63.0% | +43.4% | $+124.48 | 136 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.982 | 58.2% | +42.8% | $+539.05 | 436 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.870 | 67.6% | +39.8% | $+213.12 | 394 |
-| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 9°C on December 22? (9°C) | $0.518 | $0.370 | 85.5% | +33.7% | $-28.61 | 24 |
-| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.160 | 52.2% | +17.3% | $-54.08 | 256 |
-| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.440 | 83.4% | +9.2% | $-40.72 | 252 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.110 | 13.6% | +6.1% | $+45.31 | 535 |
+| 1 | OPEN | `weather` | **NO** | Will the highest temperature in Toronto be 5°C on December 21? (5°C) | $0.397 | $0.001 | 95.2% | +55.5% | $-99.75 | 35 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 10°C on December 21? (10°C) | $0.515 | $0.997 | 96.4% | +44.9% | $+93.42 | 57 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $47,500 in December? (↑ 47,500) | $0.197 | $0.437 | 63.0% | +43.4% | $+121.94 | 137 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.982 | 58.2% | +42.8% | $+539.05 | 437 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.870 | 67.6% | +39.8% | $+213.12 | 395 |
+| 6 | OPEN | `weather` | **NO** | Will the highest temperature in London be 9°C on December 22? (9°C) | $0.518 | $0.360 | 85.5% | +33.7% | $-30.54 | 25 |
+| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.160 | 52.2% | +17.3% | $-54.08 | 257 |
+| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.440 | 83.4% | +9.2% | $-40.72 | 253 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.110 | 13.6% | +6.1% | $+45.31 | 536 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Atlanta be between 48-49°F on December 16? (48-49°F) | $0.350 | — | 92.9% | +57.9% | $-100.00 | 54 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 18? (11°C) | $0.388 | — | 95.0% | +56.2% | $-100.00 | 55 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 12°C on December 13? (12°C) | $0.353 | — | 90.5% | +55.1% | $-100.00 | 31 |
