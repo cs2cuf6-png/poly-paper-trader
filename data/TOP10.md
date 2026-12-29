@@ -1,15 +1,15 @@
 # Top 15 High-Conviction Markets Across Top 5 Categories ($100 / Market)
 
 - Active Slots: **9 / 15** ($900.00 deployed, max 3 per category)
-- Open Unrealized PnL: **$+1,075.45**
+- Open Unrealized PnL: **$+1,033.53**
 - Closed Realized PnL: **$-1,649.94** (21 settled)
 
 ## Top 5 Categories Breakdown
 
 | Category | Open / 3 | Closed | Unrealized PnL | Realized PnL |
 |---|---:|---:|---:|---:|
-| `weather` | 3 / 3 | 14 | $-43.22 | $-949.94 |
-| `crypto` | 3 / 3 | 7 | $+733.05 | $-700.00 |
+| `weather` | 3 / 3 | 14 | $-122.47 | $-949.94 |
+| `crypto` | 3 / 3 | 7 | $+770.38 | $-700.00 |
 | `science` | 3 / 3 | 0 | $+385.62 | $+0.00 |
 | `economics` | 0 / 3 | 0 | $+0.00 | $+0.00 |
 | `tech` | 0 / 3 | 0 | $+0.00 | $+0.00 |
@@ -18,15 +18,15 @@
 
 | # | Status | Category | Side | Market | Entry | Now (Bid) | Model | Edge | PnL ($100) | Snapshots |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | OPEN | `weather` | **YES** | Will the highest temperature in Miami be 63°F or below on December 29? (63°F or below) | $0.359 | $0.419 | 100.0% | +64.1% | $+16.82 | 2 |
-| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 29? (11°C) | $0.345 | $0.230 | 86.7% | +52.1% | $-33.41 | 3 |
-| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.995 | 58.2% | +42.8% | $+547.51 | 563 |
-| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.830 | 67.6% | +39.8% | $+198.72 | 521 |
-| 5 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $47,500 in December? (↓ 47,500) | $0.369 | $0.320 | 66.7% | +29.8% | $-13.19 | 11 |
-| 6 | OPEN | `weather` | **YES** | Will the highest temperature in Paris be 10°C on December 29? (10°C) | $0.204 | $0.150 | 44.0% | +23.6% | $-26.63 | 3 |
-| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.190 | 52.2% | +17.3% | $-45.46 | 383 |
-| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.370 | 83.4% | +9.2% | $-50.15 | 379 |
-| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.440 | 13.6% | +6.1% | $+481.24 | 662 |
+| 1 | OPEN | `weather` | **YES** | Will the highest temperature in Miami be 63°F or below on December 29? (63°F or below) | $0.359 | $0.264 | 100.0% | +64.1% | $-26.40 | 3 |
+| 2 | OPEN | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 29? (11°C) | $0.345 | $0.190 | 86.7% | +52.1% | $-44.99 | 4 |
+| 3 | OPEN | `crypto` | **NO** | Will Bitcoin reach $62,500 in December? (↑ 62,500) | $0.154 | $0.994 | 58.2% | +42.8% | $+546.86 | 564 |
+| 4 | OPEN | `crypto` | **NO** | Will Bitcoin reach $52,500 in December? (↑ 52,500) | $0.278 | $0.830 | 67.6% | +39.8% | $+198.72 | 522 |
+| 5 | OPEN | `crypto` | **NO** | Will Bitcoin dip to $47,500 in December? (↓ 47,500) | $0.369 | $0.460 | 66.7% | +29.8% | $+24.80 | 12 |
+| 6 | OPEN | `weather` | **YES** | Will the highest temperature in Paris be 10°C on December 29? (10°C) | $0.204 | $0.100 | 44.0% | +23.6% | $-51.09 | 4 |
+| 7 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2028? (December 31, 2028) | $0.348 | $0.190 | 52.2% | +17.3% | $-45.46 | 384 |
+| 8 | OPEN | `science` | **NO** | Bitcoin quantum-resistant upgrade activated by December 31, 2027? (December 31, 2027) | $0.742 | $0.370 | 83.4% | +9.2% | $-50.15 | 380 |
+| 9 | OPEN | `science` | **YES** | Skin cancer vaccine FDA approved by June 30, 2027? (June 30, 2027) | $0.076 | $0.440 | 13.6% | +6.1% | $+481.24 | 663 |
 | 10 | CLOSED | `weather` | **NO** | Will the highest temperature in Atlanta be between 48-49°F on December 16? (48-49°F) | $0.350 | — | 92.9% | +57.9% | $-100.00 | 54 |
 | 11 | CLOSED | `weather` | **NO** | Will the highest temperature in Paris be 11°C on December 18? (11°C) | $0.388 | — | 95.0% | +56.2% | $-100.00 | 55 |
 | 12 | CLOSED | `weather` | **NO** | Will the highest temperature in Toronto be 5°C on December 21? (5°C) | $0.397 | — | 95.2% | +55.5% | $-100.00 | 44 |
